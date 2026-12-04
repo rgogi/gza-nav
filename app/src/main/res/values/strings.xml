@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app is Georgian-first, so these default strings are Georgian. -->
+<resources>
+    <string name="app_name">გზა</string>
+
+    <!-- Car screen -->
+    <string name="car_search">ძიება</string>
+    <string name="car_search_hint">მისამართი ან ადგილი</string>
+    <string name="car_no_recent">ბოლო დანიშნულებები ჯერ არ გაქვთ. მოძებნეთ მისამართი.</string>
+    <string name="car_no_results">ვერაფერი მოიძებნა</string>
+    <string name="car_search_error">ძიება ვერ მოხერხდა. შეამოწმეთ ინტერნეტი.</string>
+    <string name="car_route_error">მარშრუტი ვერ მოიძებნა</string>
+    <string name="car_waiting_location">GPS სიგნალი ჯერ არ არის. სცადეთ ცოტა ხანში.</string>
+    <string name="car_retry">ხელახლა ცდა</string>
+    <string name="car_start">დაწყება</string>
+    <string name="car_stop">დასრულება</string>
+    <string name="car_finish">დასრულება</string>
+    <string name="car_route_fastest">უსწრაფესი</string>
+    <string name="car_route_alternative">ალტერნატიული</string>
+    <string name="car_arrived">თქვენ მიაღწიეთ დანიშნულების ადგილს</string>
+    <string name="car_simulate">სიმულაცია</string>
+    <string name="car_no_voice">ქართული ხმა ვერ მოიძებნა. დააყენეთ RHVoice ტელეფონზე.</string>
+    <string name="car_permission_title">მდებარეობა</string>
+    <string name="car_permission_message">ნავიგაციისთვის საჭიროა თქვენი მდებარეობის ნებართვა.</string>
+    <string name="car_permission_grant">ნებართვის მიცემა</string>
+    <string name="car_permission_phone">ნებართვა მიეცით ტელეფონზე, „გზის“ აპლიკაციაში.</string>
+    <string name="destination">დანიშნულების ადგილი</string>
+
+    <!-- Notifications -->
+    <string name="nav_channel">ნავიგაცია</string>
+    <string name="nav_active">ნავიგაცია მიმდინარეობს</string>
+
+    <!-- Phone screen -->
+    <string name="phone_title">გზა — ქართული ნავიგაცია</string>
+    <string name="phone_intro">მიუერთეთ ტელეფონი მანქანას და გახსენით „გზა“ Android Auto-ს ეკრანზე. აქ შეგიძლიათ მისცეთ ნებართვები და შეამოწმოთ ქართული ხმა.</string>
+    <string name="phone_permissions_header">ნებართვები</string>
+    <string name="phone_permission_ok">მდებარეობის ნებართვა მიცემულია.</string>
+    <string name="phone_permission_needed">მდებარეობის ნებართვა საჭიროა.</string>
+    <string name="phone_grant">ნებართვების მიცემა</string>
+    <string name="phone_voice_header">ქართული ხმა</string>
+    <string name="phone_voice_loading">ხმის ძრავის შემოწმება…</string>
+    <string name="phone_voice_ready">მზადაა: %1$s</string>
+    <string name="phone_voice_missing">ქართული ხმა ვერ მოიძებნა. დააყენეთ RHVoice (უფასოა) ან სხვა ძრავა, რომელსაც ქართული აქვს.</string>
+    <string name="phone_test_voice">ხმის შემოწმება</string>
+    <string name="phone_install_voice">RHVoice-ის დაყენება</string>
+    <string name="phone_tts_settings">ხმის პარამეტრები</string>
+    <string name="phone_attribution">რუკა და მონაცემები © OpenStreetMap-ის მონაწილეები (ODbL). მარშრუტები: OSRM. რუკაზე შეცდომა შენიშნეთ? https://www.openstreetmap.org/fixthemap</string>
+</resources>
